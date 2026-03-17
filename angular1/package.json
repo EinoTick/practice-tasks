@@ -1,0 +1,16 @@
+{
+  "name": "angular-analytics-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Senior Angular Engineer Practice Tasks - Analytics Dashboard",
+  "scripts": {
+    "backend": "cd backend && node server.js",
+    "backend:seed": "cd backend && node seed.js",
+    "frontend": "cd frontend && npx ng serve --proxy-config proxy.conf.json",
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "setup": "npm install && cd backend && npm install && cd ../frontend && npm install && cd .. && npm run backend:seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
